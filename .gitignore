@@ -1,0 +1,20 @@
+# R History files
+.Rhistory
+.Rapp.history
+
+# R Data files
+*.RData
+*.Rdata
+
+# R workspace files
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
